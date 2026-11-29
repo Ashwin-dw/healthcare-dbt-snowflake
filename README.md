@@ -6,9 +6,15 @@ healthcare company or patient system. Never commit real patient data or credenti
 
 ## Architecture
 
-The following diagram illustrates the Healthcare Data Engineering architecture using dbt, Snowflake and Airflow.
+This project follows a layered ELT architecture using Snowflake and dbt.
 
-![Healthcare Data Engineering Architecture](https://raw.githubusercontent.com/Ashwin-dw/healthcare-dbt-snowflake/main/docs/architecture.png)
+- **Source Layer:** Synthetic patient, provider and insurance claim data.
+- **Raw Layer:** Loads source data into Snowflake raw tables using dbt seeds.
+- **Staging Layer:** Cleans and standardizes source data.
+- **Intermediate Layer:** Joins patient, provider and claim information.
+- **Mart Layer:** Creates patient and provider dimensions and an incremental claims fact table.
+- **Snapshot Layer:** Tracks historical changes in patient attributes using dbt snapshots.
+- **Orchestration:** Airflow DAG optionally orchestrates dbt seed, run, test and snapshot operations.
 
 ## Prerequisites
 - Python 3.10–3.12
