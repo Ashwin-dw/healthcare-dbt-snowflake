@@ -1,0 +1,6 @@
+patient_id,first_name,last_name,date_of_birth,gender,city,state,updated_at
+P1001,Aarav,Shah,1985-04-12,Male,Bengaluru,Karnataka,2026-01-10 09:00:00
+P1002,Diya,Rao,1992-08-23,Female,Hyderabad,Telangana,2026-01-11 10:30:00
+P1003,Arjun,Mehta,1978-02-05,Male,Mumbai,Maharashtra,2026-01-12 11:15:00
+P1004,Meera,Iyer,2000-11-19,Female,Chennai,Tamil Nadu,2026-01-13 12:45:00
+P1005,Kabir,Das,1969-06-30,Male,Kolkata,West Bengal,2026-01-14 14:20:00
