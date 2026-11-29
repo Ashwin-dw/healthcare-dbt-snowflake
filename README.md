@@ -8,7 +8,7 @@ healthcare company or patient system. Never commit real patient data or credenti
 
 The following diagram illustrates the Healthcare Data Engineering architecture using dbt, Snowflake and Airflow.
 
-![Healthcare Data Engineering Architecture](./docs/architecture.png)
+![Healthcare Data Engineering Architecture](https://raw.githubusercontent.com/Ashwin-dw/healthcare-dbt-snowflake/main/docs/architecture.png)
 
 ## Prerequisites
 - Python 3.10–3.12
