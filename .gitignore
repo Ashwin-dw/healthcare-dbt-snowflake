@@ -1,0 +1,1 @@
+.venv/\nvenv/\ntarget/\ndbt_packages/\nlogs/\n.env\nprofiles.yml\n*.pem\n*.key\n__pycache__/\n
