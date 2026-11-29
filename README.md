@@ -1,4 +1,3 @@
-<img width="1536" height="1024" alt="Healthcare Data Engineering ELT Architecture" src="https://github.com/user-attachments/assets/abde9101-b209-4d7b-9f5f-c53df83c8a16" /># Healthcare Data Engineering — dbt + Snowflake
 
 A portfolio ELT project using synthetic patient, provider and insurance-claim data.
 It demonstrates dbt seeds, staging/intermediate/mart models, incremental loading,
@@ -91,7 +90,7 @@ The Airflow worker needs dbt-snowflake installed and Snowflake environment
 variables configured. Follow the official Airflow installation guide for a
 Python version supported by your chosen Airflow release.
 
-## Interview explanation
+
 "I built a healthcare ELT portfolio pipeline using dbt and Snowflake. I loaded
 synthetic patient, provider and claim data, standardized it in staging models,
 joined it in an intermediate model, and built patient/provider dimensions and
