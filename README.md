@@ -6,8 +6,10 @@ data tests, snapshots and an optional Airflow DAG. It is not connected to any re
 healthcare company or patient system. Never commit real patient data or credentials.
 
 ## Architecture
-CSV seeds → Snowflake RAW schema → dbt STG views → INT view → MART dimensions/fact
-→ dbt tests + patient snapshot → optional Airflow orchestration.
+
+The following diagram illustrates the Healthcare Data Engineering architecture using dbt, Snowflake and Airflow.
+
+![Healthcare Data Engineering Architecture](docs/architecture.png)
 
 ## Prerequisites
 - Python 3.10–3.12
