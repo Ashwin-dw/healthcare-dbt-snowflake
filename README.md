@@ -1,4 +1,4 @@
-# Healthcare Data Engineering — dbt + Snowflake
+<img width="1536" height="1024" alt="Healthcare Data Engineering ELT Architecture" src="https://github.com/user-attachments/assets/abde9101-b209-4d7b-9f5f-c53df83c8a16" /># Healthcare Data Engineering — dbt + Snowflake
 
 A portfolio ELT project using synthetic patient, provider and insurance-claim data.
 It demonstrates dbt seeds, staging/intermediate/mart models, incremental loading,
@@ -9,7 +9,7 @@ healthcare company or patient system. Never commit real patient data or credenti
 
 The following diagram illustrates the Healthcare Data Engineering architecture using dbt, Snowflake and Airflow.
 
-![Healthcare Data Engineering Architecture](docs/architecture.png)
+![Healthcare Data Engineering Architecture](./docs/architecture.png)
 
 ## Prerequisites
 - Python 3.10–3.12
