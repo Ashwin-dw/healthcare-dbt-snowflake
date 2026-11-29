@@ -1,0 +1,36 @@
+version: 2
+models:
+  - name: dim_patients
+    columns:
+      - name: patient_key
+        tests: [not_null, unique]
+      - name: patient_id
+        tests: [not_null, unique]
+  - name: dim_providers
+    columns:
+      - name: provider_key
+        tests: [not_null, unique]
+      - name: provider_id
+        tests: [not_null, unique]
+  - name: fact_claims
+    columns:
+      - name: claim_key
+        tests: [not_null, unique]
+      - name: claim_id
+        tests: [not_null, unique]
+      - name: patient_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_patients')
+                field: patient_id
+      - name: provider_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_providers')
+                field: provider_id
+      - name: claim_amount
+        tests: [not_null]
