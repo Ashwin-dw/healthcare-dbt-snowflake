@@ -1,4 +1,4 @@
-
+# Healthcare Data Engineering Project
 A portfolio ELT project using synthetic patient, provider and insurance-claim data.
 It demonstrates dbt seeds, staging/intermediate/mart models, incremental loading,
 data tests, snapshots and an optional Airflow DAG. It is not connected to any real
