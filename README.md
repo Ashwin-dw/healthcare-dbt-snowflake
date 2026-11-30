@@ -89,16 +89,10 @@ from HEALTHCARE_DW.DBT_DEV_MART.FACT_CLAIMS
 group by claim_status order by claim_status;
 ```
 
-## Airflow (optional)
-`airflow/dags/healthcare_dbt_dag.py` runs seed → run → test → snapshot.
-Set Airflow Variable `DBT_PROJECT_DIR` to the absolute project directory.
-The Airflow worker needs dbt-snowflake installed and Snowflake environment
-variables configured. Follow the official Airflow installation guide for a
-Python version supported by your chosen Airflow release.
+## Airflow
 
-
-"I built a healthcare ELT portfolio pipeline using dbt and Snowflake. I loaded
+I built a healthcare ELT portfolio pipeline using dbt and Snowflake. I loaded
 synthetic patient, provider and claim data, standardized it in staging models,
 joined it in an intermediate model, and built patient/provider dimensions and
 an incremental claims fact table. I added dbt data-quality tests and a patient
-snapshot to demonstrate historical tracking. Airflow orchestrates the dbt steps."
+snapshot to demonstrate historical tracking. Airflow orchestrates the dbt steps.
